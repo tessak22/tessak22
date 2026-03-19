@@ -8,8 +8,6 @@
 
 I'm the **Founder & CEO of Built for Devs**, a software platform that bridges the gap between product teams and developers. We unlock candid developer feedback on products, helping founders and product leaders understand what developers truly want and need.
 
-As **Part-Time CTO at StatIQ Analytics**, I also lead technical strategy for a real-time sports analytics platform.
-
 I'm a **Keynote Speaker**, **Technical Leader**, and **ENTJ-A personality type** who thrives on solving hard problems and building products that matter.
 
 ---
@@ -17,7 +15,6 @@ I'm a **Keynote Speaker**, **Technical Leader**, and **ENTJ-A personality type**
 ## 💼 Professional Background
 
 - **Founder & CEO** | Built for Devs — Connecting product teams with authentic developer feedback
-- **Part-Time CTO** | StatIQ Analytics — Leading technical strategy and architecture for real-time sports analytics
 - **Head of Developer Relations** (Former) | Snapchat, Twitter, General Mills — Deep expertise in understanding developer needs and building community
 - **Keynote Speaker** | Product-Developer Fit, Founder Insights, Developer Experience
 - **Technical Leader** | Full-stack experience with passion for building products developers actually use
@@ -82,22 +79,6 @@ A software platform that connects product teams with developers for candid produ
 **Tech Stack:** Next.js • TypeScript • Supabase • PostgreSQL • shadcn/ui • Vitest • Vercel
 
 **Impact:** Helping product leaders and founders bridge the gap between their vision and developer reality
-
-### **Control Plane Growth**
-An experimental control plane for managing growth strategies, agent skills, and developer messaging. This project explores advanced growth mechanisms and automation frameworks to scale built-for-devs capabilities.
-
-**Features:**
-- VBF (Valuable Feedback) messaging system
-- Agent and skills management framework
-- Growth automation and experimentation
-- Developer messaging optimization
-
-**Tech Stack:** Next.js • TypeScript • Agent Architecture • Growth Strategy
-
-### **StatIQ Analytics** (Part-Time CTO | 9+ commits)
-Leading technical strategy and architecture for a real-time sports analytics platform serving Texas high school football. Overseeing the Laravel backend API, database architecture, and technology decisions while mentoring the engineering team.
-
-**Tech Stack:** Laravel • PostgreSQL • RESTful APIs • Real-time Data Processing
 
 ---
 
