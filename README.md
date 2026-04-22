@@ -1,6 +1,7 @@
 # Tessa Kriesel
+#### *I build, ship, and grow dev tools—from code to customers.*
 
-I build, ship, and grow dev tools—from code to customers. · Tabstack Founding GTM (Mozilla) · Founder, Built for Devs
+**Tabstack Founding GTM (Mozilla) · Founder, Built for Devs**
 
 Nearly two decades in tech, about ten years running developer relations. Previously Head of Platform DevRel at Snapchat, with DevRel stints at Twitter, Lacework, and Pantheon. Founded Devocate (acquired by Common Room). Now building and positioning dev tools people actually adopt.
 
