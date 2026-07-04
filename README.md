@@ -5,8 +5,6 @@
 
 Nearly two decades in tech, about ten years running developer relations. Previously Head of Platform DevRel at Snapchat, with DevRel stints at Twitter, Lacework, and Pantheon. Founded Devocate (acquired by Common Room). Now building and positioning dev tools people actually adopt.
 
----
-
 ## Currently
 
 **[Tabstack](https://tabstack.com)** · Founding GTM  
@@ -45,3 +43,12 @@ I speak and write on product-developer fit, dev tool GTM, and what actually driv
 - LinkedIn: [/in/tessak22](https://www.linkedin.com/in/tessak22/)
 - X: [@tessak22](https://twitter.com/tessak22)
 - Waco, Texas
+
+<div align="center">
+  <a href="https://commit-history.com/tessak22">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/tessak22?theme=dark" />
+      <img alt="tessak22's commit history" src="https://commit-history.com/embed/tessak22" />
+    </picture>
+  </a>
+</div>
