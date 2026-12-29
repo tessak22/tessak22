@@ -1,54 +1,72 @@
 # Tessa Kriesel
-#### *I build, ship, and grow dev tools—from code to customers.*
 
-**Tabstack Founding GTM (Mozilla) · Founder, Built for Devs**
+**I build with agents, and I know how to get dev tools adopted.**
 
-Nearly two decades in tech, about ten years running developer relations. Previously Head of Platform DevRel at Snapchat, with DevRel stints at Twitter, Lacework, and Pantheon. Founded Devocate (acquired by Common Room). Now building and positioning dev tools people actually adopt.
+I taught myself to code in 2006 to build tournament sites for a Guitar Hero community. Since then: engineering, then ten years leading developer relations and dev tool GTM at Snapchat, Twitter, and startups in between. Now I'm back in engineering full time.
 
-## Currently
+## Now
 
-**[Tabstack](https://tabstack.com)** · Founding GTM  
-Mozilla's new-product bet in AI tooling. First GTM hire, leading positioning, target-profile work, and early go-to-market.
+**Applied AI Architect · [Forgd](https://forgd.ai)**
+Helping companies put Claude to work across their operations.
 
-**[Built for Devs](https://builtfor.dev)** · Founder  
-The framework and data behind earning real dev tool adoption. Qualified developers evaluate your product and deliver a findings report with a prioritized action plan. Time to Value is the north-star metric.
+**Organizer · AI Tinkerers Austin**
 
----
+**Founder · [Built for Devs](https://builtfor.dev)**
+Developer GTM strategy and agentic GTM stacks for dev tool companies.
 
-## Projects
+## Building
 
-**[selah](https://github.com/tessak22/selah)** · *Pause. Reflect. Learn.*  
-A planning and curriculum tool for intentional homeschool families. Laravel · PostgreSQL · MCP-enabled planning assistant.
+### The Built for Devs Stack
 
-**[rival](https://github.com/tessak22/rival)**  
-Evidence-based competitive intelligence for dev tool teams. Runs the same test cases across competitors and compares real output, not marketing copy.
+An open-source, agent-run GTM system for dev tools. Four parts, MIT licensed.
 
-**[quiver](https://github.com/tessak22/quiver)**  
-A go-to-market content engine. Research, messaging, and campaign artifacts, all versioned.
+**[Quiver](https://github.com/built-for-devs/quiver)** · [quivergtm.dev](https://www.quivergtm.dev)
+The context layer. Positioning, audiences, voice, research, and results in one workspace that your team and your agents both work from over MCP. Quiver Hosted placed 3rd on Product Hunt on launch day.
 
----
+**[Artemis](https://github.com/built-for-devs/artemis)**
+Developer marketing and DevRel skills for Claude, grounded in your Quiver workspace. Draft a launch post, audit your docs, review the week's metrics. Deliverables are scored against a rubric, and a person decides what ships.
 
-## Speaking & Writing
+**[Artemis agent](https://github.com/built-for-devs/artemis-agent)**
+The self-host runner. Loads skills from Quiver and runs them unattended on Vercel, Netlify, Railway, or a laptop.
 
-I speak and write on product-developer fit, dev tool GTM, and what actually drives adoption. Thousands of developers in my network across the ecosystem. Engineering background, so I still build the things I ship.
+**[gtm-stack](https://github.com/built-for-devs/gtm-stack)**
+The template that ties it together: jobs, schedules, and config for one team's stack.
 
-**Stack I reach for:** Laravel · PostgreSQL · Next.js · TypeScript · Tailwind · Claude Code
+### [Unsupervised Builds](https://unsupervisedbuilds.dev)
 
----
+Agent-driven builds on real dev tools. Open-source repo, full build story, and DX findings for each one.
+
+## More Builds
+
+- **[rival](https://github.com/tessak22/rival)**: competitive intelligence dashboard that compares real product output
+- **[developer-diary](https://github.com/tessak22/developer-diary)**: structured devlog system for Claude Code
+- **[devrel-growth-advisor](https://github.com/tessak22/devrel-growth-advisor)**: my DevRel growth playbook as an agent skill
+- **[quiver-cli](https://github.com/built-for-devs/quiver-cli)**: Quiver from a terminal, a script, or CI
+- **[selah](https://github.com/tessak22/selah)**: homeschool planning app with an MCP planning assistant
+- **[Valerie-Frizzle-Agent](https://github.com/tessak22/Valerie-Frizzle-Agent)**: a homeschool teacher agent who acts like Ms. Frizzle
+
+## Latest Writing
+
+<!-- BLOG-POST-LIST:START -->
+- [How to Set Up Signup Attribution in PostHog Behind a Cookie Banner](https://tessakriesel.com/how-to-set-up-signup-attribution-in-posthog-behind-a-cookie-banner/)
+- [Dev Tool GTM, Done Agentically](https://tessakriesel.com/dev-tool-gtm-done-agentically/)
+- [How to Make Claude Code Stop Writing Output Essays](https://tessakriesel.com/how-to-make-claude-code-stop-writing-output-essays/)
+<!-- BLOG-POST-LIST:END -->
+
+## Before This
+
+**Mozilla** · Technical GTM across three new products. On one, I ran GTM like an engineer and [grew signups 71% in 90 days](https://tessakriesel.com/how-i-grew-signups-71-in-90-days-by-running-gtm-like-an-engineer/).
+
+**Snapchat** · Head of Platform Developer Relations. Ran the self-serve developer platform for the camera SDK. I started office hours so the developers who showed up would become the forum's power users and support everyone else.
+
+**Twitter** · Led developer community through the API v2 rollout, when developer trust was low. Built the feedback program I still use.
+
+**Lacework** · Recruited a seven-person developer relations team to take a security product to developers.
+
+**Devocate** · Founder and CEO. Acquired by Common Room.
+
+**Girl Develop It** · Taught about 300 women to code.
 
 ## Connect
 
-- Site: [tessakriesel.com](https://tessakriesel.com)
-- Email: [me@tessak22.com](mailto:me@tessak22.com)
-- LinkedIn: [/in/tessak22](https://www.linkedin.com/in/tessak22/)
-- X: [@tessak22](https://twitter.com/tessak22)
-- Waco, Texas
-
-<div align="center">
-  <a href="https://commit-history.com/tessak22">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/tessak22?theme=dark" />
-      <img alt="tessak22's commit history" src="https://commit-history.com/embed/tessak22" />
-    </picture>
-  </a>
-</div>
+[tessakriesel.com](https://tessakriesel.com) · [LinkedIn](https://www.linkedin.com/in/tessak22/) · [X](https://twitter.com/tessak22) · [me@tessak22.com](mailto:me@tessak22.com) · Waco, Texas
