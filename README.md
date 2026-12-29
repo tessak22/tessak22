@@ -1,18 +1,28 @@
-# Tessa Kriesel
+<h1 align="center">Tessa Kriesel</h1>
 
-**I build with agents, and I know how to get dev tools adopted.**
+<p align="center">
+  <strong>I build with agents, and I know how to get dev tools adopted.</strong>
+</p>
+
+<p align="center">
+  <a href="https://tessakriesel.com">tessakriesel.com</a> ·
+  <a href="https://www.linkedin.com/in/tessak22/">LinkedIn</a> ·
+  <a href="https://twitter.com/tessak22">X</a> ·
+  <a href="mailto:me@tessak22.com">me@tessak22.com</a> ·
+  Waco, Texas
+</p>
+
+---
 
 I taught myself to code in 2006 to build tournament sites for a Guitar Hero community. Since then: engineering, then ten years leading developer relations and dev tool GTM at Snapchat, Twitter, and startups in between. Now I'm back in engineering full time.
 
 ## Now
 
-**Applied AI Architect · [Forgd](https://forgd.ai)**
-Helping companies put Claude to work across their operations.
-
-**Organizer · AI Tinkerers Austin**
-
-**Founder · [Built for Devs](https://builtfor.dev)**
-Developer GTM strategy and agentic GTM stacks for dev tool companies.
+| Role | Where | What |
+| :--- | :--- | :--- |
+| **Applied AI Architect** | [Forgd](https://forgd.ai) | Helping companies put Claude to work across their operations |
+| **Organizer** | [AI Tinkerers Austin](https://austin.aitinkerers.org) | Austin's meetup for people building with AI. Live demos, no pitches |
+| **Founder** | [Built for Devs](https://builtfor.dev) | Developer GTM strategy and agentic GTM stacks for dev tool companies |
 
 ## Building
 
@@ -20,17 +30,12 @@ Developer GTM strategy and agentic GTM stacks for dev tool companies.
 
 An open-source, agent-run GTM system for dev tools. Four parts, MIT licensed.
 
-**[Quiver](https://github.com/built-for-devs/quiver)** · [quivergtm.dev](https://www.quivergtm.dev)
-The context layer. Positioning, audiences, voice, research, and results in one workspace that your team and your agents both work from over MCP. Quiver Hosted placed 3rd on Product Hunt on launch day.
-
-**[Artemis](https://github.com/built-for-devs/artemis)**
-Developer marketing and DevRel skills for Claude, grounded in your Quiver workspace. Draft a launch post, audit your docs, review the week's metrics. Deliverables are scored against a rubric, and a person decides what ships.
-
-**[Artemis agent](https://github.com/built-for-devs/artemis-agent)**
-The self-host runner. Loads skills from Quiver and runs them unattended on Vercel, Netlify, Railway, or a laptop.
-
-**[gtm-stack](https://github.com/built-for-devs/gtm-stack)**
-The template that ties it together: jobs, schedules, and config for one team's stack.
+| Part | What It Does |
+| :--- | :--- |
+| **[Quiver](https://github.com/built-for-devs/quiver)**<br>[quivergtm.dev](https://www.quivergtm.dev) | The context layer. Positioning, audiences, voice, research, and results in one workspace that your team and your agents both work from over MCP. Quiver Hosted placed 3rd on Product Hunt on launch day. |
+| **[Artemis](https://github.com/built-for-devs/artemis)** | Developer marketing and DevRel skills for Claude, grounded in your Quiver workspace. Draft a launch post, audit your docs, review the week's metrics. Deliverables are scored against a rubric, and a person decides what ships. |
+| **[Artemis&nbsp;agent](https://github.com/built-for-devs/artemis-agent)** | The self-host runner. Loads skills from Quiver and runs them unattended on Vercel, Netlify, Railway, or a laptop. |
+| **[gtm-stack](https://github.com/built-for-devs/gtm-stack)** | The template that ties it together: jobs, schedules, and config for one team's stack. |
 
 ### [Unsupervised Builds](https://unsupervisedbuilds.dev)
 
@@ -38,12 +43,14 @@ Agent-driven builds on real dev tools. Open-source repo, full build story, and D
 
 ## More Builds
 
-- **[rival](https://github.com/tessak22/rival)**: competitive intelligence dashboard that compares real product output
-- **[developer-diary](https://github.com/tessak22/developer-diary)**: structured devlog system for Claude Code
-- **[devrel-growth-advisor](https://github.com/tessak22/devrel-growth-advisor)**: my DevRel growth playbook as an agent skill
-- **[quiver-cli](https://github.com/built-for-devs/quiver-cli)**: Quiver from a terminal, a script, or CI
-- **[selah](https://github.com/tessak22/selah)**: homeschool planning app with an MCP planning assistant
-- **[Valerie-Frizzle-Agent](https://github.com/tessak22/Valerie-Frizzle-Agent)**: a homeschool teacher agent who acts like Ms. Frizzle
+| Build | What It Is |
+| :--- | :--- |
+| **[rival](https://github.com/tessak22/rival)** | Competitive intelligence dashboard that compares real product output |
+| **[developer-diary](https://github.com/tessak22/developer-diary)** | Structured devlog system for Claude Code |
+| **[devrel-growth-advisor](https://github.com/tessak22/devrel-growth-advisor)** | My DevRel growth playbook as an agent skill |
+| **[quiver-cli](https://github.com/built-for-devs/quiver-cli)** | Quiver from a terminal, a script, or CI |
+| **[selah](https://github.com/tessak22/selah)** | Homeschool planning app with an MCP planning assistant |
+| **[Valerie-Frizzle-Agent](https://github.com/tessak22/Valerie-Frizzle-Agent)** | A homeschool teacher agent who acts like Ms. Frizzle |
 
 ## Latest Writing
 
@@ -55,18 +62,11 @@ Agent-driven builds on real dev tools. Open-source repo, full build story, and D
 
 ## Before This
 
-**Mozilla** · Technical GTM across three new products. On one, I ran GTM like an engineer and [grew signups 71% in 90 days](https://tessakriesel.com/how-i-grew-signups-71-in-90-days-by-running-gtm-like-an-engineer/).
-
-**Snapchat** · Head of Platform Developer Relations. Ran the self-serve developer platform for the camera SDK. I started office hours so the developers who showed up would become the forum's power users and support everyone else.
-
-**Twitter** · Led developer community through the API v2 rollout, when developer trust was low. Built the feedback program I still use.
-
-**Lacework** · Recruited a seven-person developer relations team to take a security product to developers.
-
-**Devocate** · Founder and CEO. Acquired by Common Room.
-
-**Girl Develop It** · Taught about 300 women to code.
-
-## Connect
-
-[tessakriesel.com](https://tessakriesel.com) · [LinkedIn](https://www.linkedin.com/in/tessak22/) · [X](https://twitter.com/tessak22) · [me@tessak22.com](mailto:me@tessak22.com) · Waco, Texas
+| Where | What I Did |
+| :--- | :--- |
+| **Mozilla** | Technical GTM across three new products. On one, I ran GTM like an engineer and [grew signups 71% in 90 days](https://tessakriesel.com/how-i-grew-signups-71-in-90-days-by-running-gtm-like-an-engineer/). |
+| **Snapchat** | Head of Platform Developer Relations. Ran the self-serve developer platform for the camera SDK. I started office hours so the developers who showed up would become the forum's power users and support everyone else. |
+| **Twitter** | Led developer community through the API v2 rollout, when developer trust was low. Built the feedback program I still use. |
+| **Lacework** | Recruited a seven-person developer relations team to take a security product to developers. |
+| **Devocate** | Founder and CEO. Acquired by Common Room. |
+| **Girl&nbsp;Develop&nbsp;It** | Taught about 300 women to code. |
