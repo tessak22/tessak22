@@ -14,7 +14,7 @@
 
 ---
 
-I taught myself to code in 2006 to build tournament sites for a Guitar Hero community. Since then: engineering, then ten years leading developer relations and dev tool GTM at Snapchat, Twitter, and startups in between. Now I'm back in engineering full time.
+I taught myself to code in 2006 to build tournament sites for a Guitar Hero community. Since then: engineering, then ten years leading developer relations and dev tool GTM at Mozilla, Snapchat, Twitter, and startups in between. Now I'm back in engineering full time.
 
 ## Now
 
