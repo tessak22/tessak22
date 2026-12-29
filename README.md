@@ -32,7 +32,7 @@ An open-source, agent-run GTM system for dev tools. Four parts, MIT licensed.
 
 | Part | What It Does |
 | :--- | :--- |
-| **[Quiver](https://github.com/built-for-devs/quiver)**<br>[quivergtm.dev](https://www.quivergtm.dev) | The context layer. Positioning, audiences, voice, research, and results in one workspace that your team and your agents both work from over MCP. Quiver Hosted placed 3rd on Product Hunt on launch day. |
+| **[Quiver](https://github.com/built-for-devs/quiver)**<br>[quivergtm.dev](https://www.quivergtm.dev) | The context layer. Positioning, audiences, voice, research, and results in one workspace that your team and your agents both work from over MCP. Quiver Hosted placed 3rd on Product Hunt on Vercel Day. |
 | **[Artemis](https://github.com/built-for-devs/artemis)** | Developer marketing and DevRel skills for Claude, grounded in your Quiver workspace. Draft a launch post, audit your docs, review the week's metrics. Deliverables are scored against a rubric, and a person decides what ships. |
 | **[Artemis&nbsp;agent](https://github.com/built-for-devs/artemis-agent)** | The self-host runner. Loads skills from Quiver and runs them unattended on Vercel, Netlify, Railway, or a laptop. |
 | **[gtm-stack](https://github.com/built-for-devs/gtm-stack)** | The template that ties it together: jobs, schedules, and config for one team's stack. |
