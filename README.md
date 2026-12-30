@@ -58,6 +58,8 @@ Agent-driven builds on real dev tools. Open-source repo, full build story, and D
 - [How to Set Up Signup Attribution in PostHog Behind a Cookie Banner](https://tessakriesel.com/how-to-set-up-signup-attribution-in-posthog-behind-a-cookie-banner/)
 - [Dev Tool GTM, Done Agentically](https://tessakriesel.com/dev-tool-gtm-done-agentically/)
 - [How to Make Claude Code Stop Writing Output Essays](https://tessakriesel.com/how-to-make-claude-code-stop-writing-output-essays/)
+- [How I Grew Signups 71% in 90 Days by Running GTM Like an Engineer](https://tessakriesel.com/how-i-grew-signups-71-in-90-days-by-running-gtm-like-an-engineer/)
+- [I Stopped Checking My Mentions Dashboard. Now an Agent Drafts the Replies.](https://tessakriesel.com/i-stopped-checking-my-mentions-dashboard-now-an-agent-drafts-the-replies/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Before This
